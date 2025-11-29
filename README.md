@@ -36,3 +36,4 @@ the lesion is cancerous, returning probability scores and image data.
 - The upload form sends the image to `/api/predict`. Backend responds with JSON: `{ pred, prob, img_data }`.
 - The app stores the last response in `localStorage` so the Result page persists on refresh.
 
+"# Skin-Cancer-Detection-Using-Deep-Learning-Ensembles-Website-React-" 
