@@ -37,3 +37,4 @@ the lesion is cancerous, returning probability scores and image data.
 - The app stores the last response in `localStorage` so the Result page persists on refresh.
 
 "# Skin-Cancer-Detection-Using-Deep-Learning-Ensembles-Website-React-" 
+"# Skin-Cancer-Detection-Using-Deep-Learning-Ensembles-Website-React-" 
